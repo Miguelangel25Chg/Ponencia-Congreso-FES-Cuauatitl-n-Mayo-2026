@@ -41,6 +41,7 @@ Para la implementación en el aula y la formulación de conjeturas geométricas 
 
 ## 📂 Contenido del Repositorio
 * `Memoria_CISEMAT_2026-436-447.pdf`: [https://matematicasfesc.cuautitlan.unam.mx/Memorias/Congreso18/imagenes/Memoria_CISEMAT_2026.pdf]
+* Video del Congreso 7 y 8 de mayo de 2026:(https://drive.google.com/file/d/1_ERAPn4b7Dbf9xMzwuGLObYvqD3uL291/view?usp=sharing)
 
 ## 👥 Autores y Créditos
 * **Mtro. Miguel Ángel Chávez García** (Diseño Analítico, Programación de Interactivos y Redacción de Contenidos)
